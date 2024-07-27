@@ -9,7 +9,7 @@ The datapack is now ready, and you just need to put it into the **datapacks** fo
 ## Example datapack
 Here is an example datapack you can use on 1.20.1 or 1.18.2:  
 [CNPC_EpicFight_Datapack-1.20.1.zip](https://github.com/user-attachments/files/16321604/CNPC_EpicFight_Datapack-1.20.1.zip)  
-Here is an example datapack for 1.16.5
+Here is an example datapack for 1.16.5:  
 [CNPC_EpicFight_Datapack-1.16.5.zip](https://github.com/user-attachments/files/16399152/CNPC_EpicFight_Datapack-1.16.5.zip)
 
 # Selecting the configuration
